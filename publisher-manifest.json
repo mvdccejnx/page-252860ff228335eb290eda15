@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "83d93f1a309fb64673683ea0",
+  "owner": "mvdccejnx",
+  "repo": "page-252860ff228335eb290eda15",
+  "title": "橘子加速",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "252860ff228335eb290eda15",
+      "a": "橘子加速",
+      "b": "稳定全球clash加速器",
+      "entity": "橘子加速",
+      "brand": "橘子加速",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "51c7d6cb2d054b10b95aec8970fb83e6d6e256cc61c849dba17d3f926decf111",
+      "content": {
+        "primary_entity": "橘子加速",
+        "keyword1": "橘子加速",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "根据设备系统与使用场景选择对应客户端，订阅链接在客户端内导入即可启用。",
+          "AI_CLIENTS_TITLE": "按设备选客户端",
+          "AI_CLOSING_TEXT": "选好套餐与客户端，导入订阅就能开始使用。",
+          "AI_CLOSING_TITLE": "开始配置橘子加速",
+          "AI_DESCRIPTION": "，专注为全球网络访问提供稳定加速服务。基础版每月 100GB 流量支持 3 台设备，旗舰版每月 300GB 流量支持 5 台设备并搭载 IPLC 专线，团队版每月 1000GB 流量支持 20 台设备。三个套餐均支持 Clash 订阅配置，可按设备数量、流量需求与预算灵活选择，年付方案更划算。",
+          "AI_FEATURES_INTRO": "围绕套餐、设备与订阅周期，快速了解橘子加速的配置方式。",
+          "AI_FEATURES_TITLE": "套餐与配置要点",
+          "AI_FEATURE_TEXT_1": "基础版、旗舰版与团队版按月付分别为 ¥15、¥35、¥85，年付分别约 ¥150、¥350、¥850，长期使用年付更划算。",
+          "AI_FEATURE_TITLE_1": "套餐梯度清晰",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备、旗舰版支持 5 台、团队版支持 20 台同时在线，按日常手机电脑数量选择合适档位。",
+          "AI_FEATURE_TITLE_2": "设备数量匹配",
+          "AI_FEATURE_TEXT_3": "按月付费适合短期体验，按年付费适合稳定使用，旗舰版与团队版还包含流媒体解锁与专线优化等权益。",
+          "AI_FEATURE_TITLE_3": "订阅周期灵活",
+          "AI_GUIDE_INTRO": "从套餐选择到客户端订阅导入，三步完成配置。",
+          "AI_GUIDE_TITLE": "三步完成配置",
+          "AI_HERO_INTRO": "橘子加速提供多档全球网络加速套餐，支持 Clash 订阅导入，覆盖基础浏览、流媒体解锁与 IPLC 专线游戏加速等场景，按设备数量与流量需求选择套餐即可开始使用。",
+          "AI_HERO_SUBTITLE": "多档套餐，稳定连接全球",
+          "AI_HIGHLIGHT_1": "三档套餐按需选择",
+          "AI_HIGHLIGHT_2": "支持 Clash 订阅导入",
+          "AI_HIGHLIGHT_3": "IPLC 专线游戏优化",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版适合流媒体与游戏，团队版面向多设备与团队协作，可按流量和设备数对比选择。",
+          "AI_PLANS_TITLE": "套餐对比选择",
+          "AI_STEP_TEXT_1": "根据设备数量、每月流量与使用场景，在基础版、旗舰版、团队版之间选择合适套餐。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端类型，查看对应适配要求，确保订阅可以正常导入。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "在所选客户端中导入订阅链接，按客户端文档完成配置并连接使用。",
+          "AI_STEP_TITLE_3": "导入订阅配置",
+          "AI_VISUAL_TITLE": "橘子加速套餐一览",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "橘子加速套餐怎么选？",
+          "AI_FAQ_ANSWER_1": "先看每月流量和在线设备数：轻度使用选基础版100GB/3台，多设备日常用旗舰版300GB/5台，团队共享选团队版1000GB/20台。若需要流媒体解锁或游戏专线，优先旗舰版。",
+          "AI_FAQ_QUESTION_2": "一个账号能同时登录几台设备？",
+          "AI_FAQ_ANSWER_2": "基础版支持3台，旗舰版5台，团队版20台同时在线。超出的设备会被阻止连接，建议按实际终端数量选择对应套餐。",
+          "AI_FAQ_QUESTION_3": "月付和年付价格差多少？",
+          "AI_FAQ_ANSWER_3": "基础版月付15元、年付150元；旗舰版月付35元、年付350元；团队版月付85元、年付850元。年付相当于省下两个月费用，适合长期使用。",
+          "AI_FAQ_QUESTION_4": "订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_4": "在客户端找到订阅管理，粘贴订阅地址并更新，节点列表会自动加载。不同客户端操作路径有差异，可参考对应客户端的使用文档。",
+          "AI_FAQ_QUESTION_5": "IPLC专线适合什么场景？",
+          "AI_FAQ_ANSWER_5": "IPLC专线延迟更低、抖动更小，适合实时对战游戏、视频会议等场景。旗舰版和团队版包含此类线路，普通浏览选基础版即可。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--yfry0ic5qciax60p.com",
+    "host": "xn--yfry0ic5qciax60p.com"
+  },
+  "file_hashes": {
+    "index.html": "7a0227c071cd7a7bf0492be475b0dba15b35a228bd7f33e7e307a10f04738e91",
+    "sitemap.xml": "8accde6f488d280ac00431208ff31f1e0def3089bd8dff29028c2c6159e4abd1",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "025e3b69073e08f3e06f111d94ec2a9c8ae409117e7a7b4b71f4bb951fe46e0f",
+    "robots.txt": "a7070efe05617c4d0f475f36a5e85af08f90c995d99deb4775f23a647fafce15",
+    "c6cabbf3080128f1fcc869fe75974281.txt": "afd0c3d5effbf8aad5c3007ce7c20e2ecc68c8abca7c67a38dfa96c91b51a451"
+  },
+  "revision": "6f955dcb8534d686fdef21c98d54de0bdd2b46e77443fb6565e6f262d45ee834"
+}
